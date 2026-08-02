@@ -1,0 +1,270 @@
+import p1 from "@/assets/p1.jpg";
+import p2 from "@/assets/p2.jpg";
+import p3 from "@/assets/p3.jpg";
+import p4 from "@/assets/p4.jpg";
+
+export const NAV_LINKS = [
+  { label: "Home", href: "#home" },
+  { label: "About", href: "#about" },
+  { label: "Skills", href: "#skills" },
+  { label: "Projects", href: "#projects" },
+  { label: "Journey", href: "#journey" },
+  { label: "Services", href: "#services" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const ROLES = [
+  "Frontend Developer",
+  "React Developer",
+  "Java Programmer",
+  "Problem Solver",
+  "UI Designer",
+];
+
+export const COUNTERS = [
+  { label: "Projects Completed", value: 5, suffix: "+" },
+  { label: "Hackathons", value: 5, suffix: "+" },
+  { label: "Technologies", value: 15, suffix: "+" },
+  { label: "Experience", value: "Fresher", suffix: "" },
+];
+
+export const ABOUT_CARDS = [
+  {
+    title: "Education",
+    icon: "GraduationCap",
+    text: "Diploma in Computer Science and B.Tech in Computer Science and Engineering — strong foundation in DSA, OOP and system design.",
+  },
+  {
+    title: "Experience",
+    icon: "Briefcase",
+    text: "2+ years building production-grade React interfaces and full-stack products.",
+  },
+  {
+    title: "Skills",
+    icon: "Code2",
+    text: "React, TypeScript, Tailwind, Node.js, Java, Python and modern tooling.",
+  },
+  {
+    title: "Interests",
+    icon: "Sparkles",
+    text: "AI products, motion design, IoT tinkering and open-source contribution.",
+  },
+];
+
+export const SKILL_GROUPS = [
+  {
+    group: "Frontend",
+    icon: "MonitorSmartphone",
+    skills: [
+      { name: "HTML", level: 95 },
+      { name: "CSS", level: 92 },
+      { name: "JavaScript", level: 90 },
+      { name: "TypeScript", level: 85 },
+      { name: "React", level: 92 },
+      { name: "Next.js", level: 80 },
+      { name: "Tailwind CSS", level: 93 },
+      { name: "Bootstrap", level: 82 },
+    ],
+  },
+  {
+    group: "Backend",
+    icon: "Server",
+    skills: [
+      { name: "Node.js", level: 85 },
+      { name: "Express.js", level: 82 },
+      { name: "FastAPI", level: 76 },
+    ],
+  },
+  {
+    group: "Programming",
+    icon: "Terminal",
+    skills: [
+      { name: "Java", level: 95 },
+      { name: "Python", level: 84 },
+      { name: "C", level: 78 },
+      { name: "SQL", level: 82 },
+    ],
+  },
+  {
+    group: "Database",
+    icon: "Database",
+    skills: [
+      { name: "MySQL", level: 84 },
+      { name: "MongoDB", level: 70 },
+      { name: "Supabase", level: 78 },
+    ],
+  },
+  {
+    group: "Tools",
+    icon: "Wrench",
+    skills: [
+      { name: "Git", level: 90 },
+      { name: "GitHub", level: 90 },
+      { name: "VS Code", level: 94 },
+      { name: "Docker", level: 72 },
+      { name: "Figma", level: 80 },
+    ],
+  },
+];
+
+export type Project = {
+  title: string;
+  description: string;
+  detail: string;
+  tech: string[];
+  image: string;
+  category: "Web" | "AI" | "IoT";
+};
+
+export const PROJECTS: Project[] = [
+  {
+    title: "Smart Bharat",
+    description: "AI-powered citizen service platform",
+    detail:
+      "A unified portal that lets citizens discover, apply for and track government schemes with an AI assistant that answers eligibility questions in regional languages.",
+    tech: ["React", "TypeScript", "Tailwind", "Gemini API"],
+    image: p1,
+    category: "AI",
+  },
+  {
+    title: "Blood & Plasma Donor System",
+    description: "Donor matching and request management platform",
+    detail:
+      "Real-time donor registry with blood-group matching, request tracking, hospital dashboards and SMS-style notifications for urgent plasma needs.",
+    tech: ["React", "Node.js", "MongoDB"],
+    image: p2,
+    category: "Web",
+  },
+  {
+    title: "E-Tongue Based Dravya Identification System",
+    description: "Software + Hardware Project | Winner - SIH Internal Hackathon",
+    detail:
+      "A combined software and hardware system for identifying Dravya using E-Tongue technology, recognized as the winner of the SIH Internal Hackathon.",
+    tech: ["React", "FastAPI", "Gemini API", "Sensors"],
+    image: p3,
+    category: "AI",
+  },
+  {
+    title: "Smart Home Automation",
+    description: "IoT Project",
+    detail:
+      "ESP32-based home controller with relay automation, sensor telemetry and a mobile-friendly control panel for lights, fans and climate.",
+    tech: ["ESP32", "Arduino"],
+    image: p4,
+    category: "IoT",
+  },
+];
+
+export const TIMELINE = [
+  {
+    year: "2021",
+    tag: "Education",
+    title: "Started Education",
+    text: "Began my academic journey with a focus on building strong technical fundamentals.",
+  },
+  {
+    year: "2023",
+    tag: "Education",
+    title: "Completed Diploma",
+    text: "Completed my diploma and prepared for the next stage of my engineering education.",
+  },
+  {
+    year: "2023",
+    tag: "Education",
+    title: "Started B.Tech in Computer Science and Engineering",
+    text: "Started my B.Tech journey with a focus on computer science, software development and engineering.",
+  },
+  {
+    year: "2023",
+    tag: "Web Development",
+    title: "Started Building Websites",
+    text: "Started creating responsive websites and growing my skills in frontend development and user-focused design.",
+  },
+  {
+    year: "2024",
+    tag: "Projects",
+    title: "Smart Bharat and E-Tongue Based Dravya Identification System",
+    text: "Designed and built two AI-first products end to end, from UX to API integration.",
+  },
+  {
+    year: "2025",
+    tag: "Achievements",
+    title: "Hackathon Winner & Open Source",
+    text: "Won a national-level hackathon and contributed to open-source UI tooling.",
+  },
+];
+
+export const ACHIEVEMENTS = [
+  { emoji: "🏆", title: "Hackathon Winner", text: "1st place, national-level 36-hour hackathon." },
+  { emoji: "🥇", title: "Coding Competition", text: "Top 10 finalist in inter-college coding contest." },
+  { emoji: "🎖️", title: "Open Source Contributor", text: "Merged PRs in UI and developer-tooling repos." },
+  { emoji: "⭐", title: "Top Performer", text: "Recognised for delivery quality during internship." },
+];
+
+export const CERTIFICATES = [
+  {
+    issuer: "SIH Internal Hackathon",
+    title: "SIH Internal Hackathon Winner",
+    year: "2025",
+    detail:
+      "Won the Internal Smart India Hackathon (SIH) by developing an E-Tongue Based Dravya Identification System, an AI and IoT solution that identifies Ayurvedic liquids using pH and TDS sensor data. Demonstrated innovation, teamwork, and real-world problem-solving.",
+  },
+  {
+    issuer: "TrackShift Hackathon",
+    title: "TrackShift Hackathon - Top 10 Finalist",
+    year: "2025",
+    detail:
+      "Sponsored by the Haas F1 Team and hosted at Plaksha University, Punjab. Recognized as one of the Top 10 shortlisted teams in the TrackShift Hackathon. Collaborated with a multidisciplinary team to develop an innovative technology solution, demonstrating technical expertise, creativity, and effective teamwork in a highly competitive environment.",
+  },
+  {
+    issuer: "Sanjay Ghodawat University",
+    title: "Prabhal Hackathon - Participant",
+    year: "2024",
+    detail:
+      "Participated in the Prabhal Hackathon hosted by Sanjay Ghodawat University, presenting Smart Bharat AI, an AI-powered citizen services platform that simplifies access to government services through AI assistance, government scheme information, weather updates, emergency services, and real-time public information.",
+  },
+  {
+    issuer: "DKTE Society's Textile & Engineering Institute",
+    title: "Prarambh Hackathon - Participant",
+    year: "2025",
+    detail:
+      "Participated in the Prarambh Hackathon hosted by DKTE Society's Textile & Engineering Institute, presenting the Blood & Plasma Donation System. The project connects blood and plasma donors with patients through donor registration, emergency blood requests, blood availability search, and AI-powered assistance to improve response time during medical emergencies.",
+  },
+];
+
+export const SERVICES = [
+  { title: "Frontend Development", icon: "Code2", text: "Pixel-accurate, accessible interfaces built with React and TypeScript." },
+  { title: "UI Design", icon: "PenTool", text: "Design systems, typography and motion that feel premium by default." },
+  { title: "Website Development", icon: "Globe", text: "Marketing sites and web apps that load fast and convert." },
+  { title: "Responsive Design", icon: "Smartphone", text: "Layouts that stay perfect from 320px to ultrawide displays." },
+  { title: "API Integration", icon: "Plug", text: "REST, AI and third-party APIs wired up with resilient state handling." },
+  { title: "React Development", icon: "Atom", text: "Scalable component architecture, hooks and performance tuning." },
+];
+
+export const TESTIMONIALS = [
+  {
+    name: "Priya Sharma",
+    role: "Product Manager, Fintech Startup",
+    quote:
+      "Aditya turned a rough brief into an interface our users genuinely enjoy. The attention to motion and detail is rare.",
+  },
+  {
+    name: "Rahul Verma",
+    role: "Engineering Lead",
+    quote:
+      "Clean, well-structured React code and thoughtful component APIs. Onboarding the rest of the team was effortless.",
+  },
+  {
+    name: "Sneha Patil",
+    role: "Founder, D2C Brand",
+    quote:
+      "Our new site is fast, beautiful and fully responsive. Conversions went up within the first month.",
+  },
+];
+
+export const SOCIALS = [
+  { label: "GitHub", icon: "Github", href: "https://github.com" },
+  { label: "LinkedIn", icon: "Linkedin", href: "https://linkedin.com" },
+  { label: "Instagram", icon: "Instagram", href: "https://instagram.com" },
+  { label: "Email", icon: "Mail", href: "mailto:nikama235@gmail.com" },
+];
