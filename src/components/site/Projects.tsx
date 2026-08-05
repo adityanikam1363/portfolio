@@ -70,26 +70,18 @@ function ProjectCard({ project, onOpen }: { project: Project; onOpen: () => void
             ))}
           </ul>
           <div className="mt-6 flex flex-wrap gap-2">
-            <motion.a
-              href="https://github.com"
-              target="_blank"
-              rel="noreferrer"
-              whileHover={{ scale: 1.05, y: -2 }}
-              whileTap={{ scale: 0.97 }}
-              className="inline-flex items-center gap-1.5 rounded-xl border border-glass-border px-3.5 py-2 text-xs font-semibold"
-            >
-              <Github className="h-3.5 w-3.5" /> GitHub
-            </motion.a>
-            <motion.a
-              href="https://github.com"
-              target="_blank"
-              rel="noreferrer"
-              whileHover={{ scale: 1.05, y: -2 }}
-              whileTap={{ scale: 0.97 }}
-              className="bg-brand-gradient inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold text-primary-foreground"
-            >
-              <ExternalLink className="h-3.5 w-3.5" /> Live Demo
-            </motion.a>
+            {project.demo && (
+              <motion.a
+                href={project.demo}
+                target="_blank"
+                rel="noreferrer"
+                whileHover={{ scale: 1.05, y: -2 }}
+                whileTap={{ scale: 0.97 }}
+                className="bg-brand-gradient inline-flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold text-primary-foreground"
+              >
+                <ExternalLink className="h-3.5 w-3.5" /> Live Demo
+              </motion.a>
+            )}
             <button
               type="button"
               onClick={onOpen}

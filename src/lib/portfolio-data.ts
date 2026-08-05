@@ -114,6 +114,9 @@ export type Project = {
   tech: string[];
   image: string;
   category: "Web" | "AI" | "IoT";
+  github?: string;
+  github2?: string;
+  demo?: string;
 };
 
 export const PROJECTS: Project[] = [
@@ -124,6 +127,7 @@ export const PROJECTS: Project[] = [
       "A unified portal that lets citizens discover, apply for and track government schemes with an AI assistant that answers eligibility questions in regional languages.",
     tech: ["React", "TypeScript", "Tailwind", "Gemini API"],
     image: p1,
+    github: "https://github.com/adityanikam1363/smart-bharat-ai",
     category: "AI",
   },
   {
@@ -133,6 +137,9 @@ export const PROJECTS: Project[] = [
       "Real-time donor registry with blood-group matching, request tracking, hospital dashboards and SMS-style notifications for urgent plasma needs.",
     tech: ["React", "Node.js", "MongoDB"],
     image: p2,
+    github: "https://github.com/adityanikam1363/call-for-life",
+    github2: "https://github.com/adityanikam1363/blood-bank-dashboard1",
+    demo: "https://blood-bank-dashboard1.onrender.com/",
     category: "Web",
   },
   {
