@@ -8,7 +8,7 @@ const socialIcons = { Github, Linkedin, Instagram, Mail } as const;
 
 const socials = [
   { label: "GitHub", icon: "Github" as const, href: "https://github.com" },
-  { label: "LinkedIn", icon: "Linkedin" as const, href: "https://linkedin.com" },
+  { label: "LinkedIn", icon: "Linkedin" as const, href: "https://www.linkedin.com/in/adityanikam24?utm_source=share_via&utm_content=profile&utm_medium=member_android" },
   { label: "Instagram", icon: "Instagram" as const, href: "https://instagram.com" },
   { label: "Email", icon: "Mail" as const, href: "mailto:nikama235@gmail.com" },
 ];

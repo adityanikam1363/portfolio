@@ -7,7 +7,7 @@ import { Reveal, SectionHeading } from "./Reveal";
 
 const socials = [
   { label: "GitHub", Icon: Github, href: "https://github.com" },
-  { label: "LinkedIn", Icon: Linkedin, href: "https://linkedin.com" },
+  { label: "LinkedIn", Icon: Linkedin, href: "https://www.linkedin.com/in/adityanikam24?utm_source=share_via&utm_content=profile&utm_medium=member_android" },
   { label: "Instagram", Icon: Instagram, href: "https://instagram.com" },
   { label: "Email", Icon: Mail, href: "mailto:nikama235@gmail.com" },
 ];
