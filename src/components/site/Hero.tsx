@@ -201,8 +201,8 @@ export function Hero() {
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
               className="glass absolute -bottom-6 -left-4 rounded-2xl px-4 py-3"
             >
-              <p className="text-lg font-bold text-gradient">0 yrs</p>
-              <p className="text-[11px] text-muted-foreground">Fresher building for the web</p>
+              <p className="text-lg font-bold text-gradient">1 yr</p>
+              <p className="text-[11px] text-muted-foreground">1 year building for the web</p>
             </motion.div>
             <motion.div
               animate={{ y: [0, 14, 0] }}

@@ -25,7 +25,7 @@ export const COUNTERS = [
   { label: "Projects Completed", value: 5, suffix: "+" },
   { label: "Hackathons", value: 5, suffix: "+" },
   { label: "Technologies", value: 15, suffix: "+" },
-  { label: "Experience", value: "Fresher", suffix: "" },
+  { label: "Experience", value: "1 year", suffix: "" },
 ];
 
 export const ABOUT_CARDS = [
