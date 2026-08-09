@@ -124,7 +124,7 @@ export const PROJECTS: Project[] = [
     title: "Smart Bharat",
     description: "AI-powered citizen service platform",
     detail:
-      "A unified portal that lets citizens discover, apply for and track government schemes with an AI assistant that answers eligibility questions in regional languages.",
+      "Developed an AI-powered smart village platform offering real-time weather updates, news, AI assistance, and location-based information using Next.js, TypeScript, Tailwind CSS, and Google Gemini API.",
     tech: ["React", "TypeScript", "Tailwind", "Gemini API"],
     image: p1,
     github: "https://github.com/adityanikam1363/smart-bharat-ai",
@@ -134,8 +134,8 @@ export const PROJECTS: Project[] = [
     title: "Blood & Plasma Donor System",
     description: "Donor matching and request management platform",
     detail:
-      "Real-time donor registry with blood-group matching, request tracking, hospital dashboards and SMS-style notifications for urgent plasma needs.",
-    tech: ["React", "Node.js", "MongoDB"],
+      "Developed a web-based dashboard to manage blood donors, blood groups, donation records, and blood availability. The system provides a centralized interface for monitoring and managing blood-bank data efficiently, enhanced with N8N automation for workflow orchestration.",
+    tech: ["React", "Node.js", "MongoDB", "N8N"],
     image: p2,
     github: "https://github.com/adityanikam1363/call-for-life",
     github2: "https://github.com/adityanikam1363/blood-bank-dashboard1",
@@ -146,19 +146,19 @@ export const PROJECTS: Project[] = [
     title: "E-Tongue Based Dravya Identification System",
     description: "Software + Hardware Project | Winner - SIH Internal Hackathon",
     detail:
-      "A combined software and hardware system for identifying Dravya using E-Tongue technology, recognized as the winner of the SIH Internal Hackathon.",
+      "Developed an e-tongue system to identify Ayurvedic extracts such as neem, haldi, and rock salt using Random Forest, achieving 94.2% accuracy. Overcame sensor noise through analog filtering and planned improvements using multi-frequency AC impedance analysis.",
     tech: ["React", "FastAPI", "Gemini API", "Sensors"],
     image: p3,
     category: "AI",
   },
   {
-    title: "Smart Home Automation",
-    description: "IoT Project",
+    title: "Kolhapur CityCare — In Progress",
+    description: "Smart City Issue Reporting Platform",
     detail:
-      "ESP32-based home controller with relay automation, sensor telemetry and a mobile-friendly control panel for lights, fans and climate.",
-    tech: ["ESP32", "Arduino"],
+      "Developing a smart civic-issue reporting platform for Kolhapur that allows citizens to report and track issues such as potholes, garbage, street lights, water supply, and drainage. The platform aims to improve communication between citizens and local authorities through a centralized digital system.",
+    tech: ["React.js", "Node.js", "MongoDB", "Google Maps API"],
     image: p4,
-    category: "IoT",
+    category: "Civic Tech",
   },
 ];
 
@@ -168,6 +168,12 @@ export const TIMELINE = [
     tag: "Education",
     title: "Started Education",
     text: "Began my academic journey with a focus on building strong technical fundamentals.",
+  },
+  {
+    year: "2022",
+    tag: "Internship",
+    title: "Java Development Internship",
+    text: "Completed a 6-week internship focused on Java programming and core software development concepts at MSME Technology Centre – Indo German Tool Room, Aurangabad.",
   },
   {
     year: "2023",
@@ -206,6 +212,7 @@ export const ACHIEVEMENTS = [
   { emoji: "🥇", title: "Coding Competition", text: "Top 10 finalist in inter-college coding contest." },
   { emoji: "🎖️", title: "Open Source Contributor", text: "Merged PRs in UI and developer-tooling repos." },
   { emoji: "⭐", title: "Top Performer", text: "Recognised for delivery quality during internship." },
+  { emoji: "⭐", title: "Hackathon Organizer", text: "Organized and managed hackathon events, coordinating participants, teams, mentors, and event activities to ensure a smooth and successful experience." },
 ];
 
 export const CERTIFICATES = [
@@ -236,6 +243,20 @@ export const CERTIFICATES = [
     year: "2025",
     detail:
       "Participated in the Prarambh Hackathon hosted by DKTE Society's Textile & Engineering Institute, presenting the Blood & Plasma Donation System. The project connects blood and plasma donors with patients through donor registration, emergency blood requests, blood availability search, and AI-powered assistance to improve response time during medical emergencies.",
+  },
+  {
+    issuer: "YASHWANTRAO BHOSALE INSTITUTE OF TECHNOLOGY, SAWANTWADI",
+    title: "State-Level Project Competition – Participant",
+    year: "2022",
+    detail:
+      "Participated with a Smart Automated Plant Watering System project.",
+  },
+  {
+    issuer: "WORDCAMP KOLHAPUR",
+    title: "E-Commerce Website Workshop – Participant",
+    year: "2026",
+    detail:
+      "Participated in a hands-on workshop on building an E-commerce website using WordPress.",
   },
 ];
 
