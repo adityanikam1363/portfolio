@@ -1,15 +1,14 @@
 import { motion } from "motion/react";
-import { Download, FolderOpen, Github, Instagram, Linkedin, Mail, Send } from "lucide-react";
+import { Download, FolderOpen, Github, Linkedin, Mail, Send } from "lucide-react";
 import { useEffect, useState } from "react";
 import profile from "@/assets/profile.png";
 import { ROLES } from "@/lib/portfolio-data";
 
-const socialIcons = { Github, Linkedin, Instagram, Mail } as const;
+const socialIcons = { Github, Linkedin, Mail } as const;
 
 const socials = [
   { label: "GitHub", icon: "Github" as const, href: "https://github.com" },
   { label: "LinkedIn", icon: "Linkedin" as const, href: "https://www.linkedin.com/in/adityanikam24?utm_source=share_via&utm_content=profile&utm_medium=member_android" },
-  { label: "Instagram", icon: "Instagram" as const, href: "https://instagram.com" },
   { label: "Email", icon: "Mail" as const, href: "mailto:nikama235@gmail.com" },
 ];
 

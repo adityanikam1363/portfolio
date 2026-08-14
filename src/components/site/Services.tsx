@@ -1,7 +1,6 @@
-import { AnimatePresence, motion } from "motion/react";
-import { Atom, Code2, Globe, PenTool, Plug, Quote, Smartphone } from "lucide-react";
-import { useEffect, useState } from "react";
-import { SERVICES, TESTIMONIALS } from "@/lib/portfolio-data";
+import { motion } from "motion/react";
+import { Atom, Code2, Globe, PenTool, Plug, Smartphone } from "lucide-react";
+import { SERVICES } from "@/lib/portfolio-data";
 import { Reveal, SectionHeading } from "./Reveal";
 
 const icons = { Code2, PenTool, Globe, Smartphone, Plug, Atom } as const;
@@ -87,11 +86,6 @@ export function Services() {
               </Reveal>
             );
           })}
-        </div>
-
-        <div className="mt-24">
-          <SectionHeading eyebrow="Testimonials" title="Kind words" />
-          <Testimonials />
         </div>
       </div>
     </section>

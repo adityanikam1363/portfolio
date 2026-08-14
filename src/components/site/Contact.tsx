@@ -1,5 +1,5 @@
 import { motion } from "motion/react";
-import { Github, Instagram, Linkedin, Mail, MapPin, Phone, Send } from "lucide-react";
+import { Github, Linkedin, Mail, MapPin, Phone, Send } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
 import { NAV_LINKS } from "@/lib/portfolio-data";
@@ -8,7 +8,6 @@ import { Reveal, SectionHeading } from "./Reveal";
 const socials = [
   { label: "GitHub", Icon: Github, href: "https://github.com" },
   { label: "LinkedIn", Icon: Linkedin, href: "https://www.linkedin.com/in/adityanikam24?utm_source=share_via&utm_content=profile&utm_medium=member_android" },
-  { label: "Instagram", Icon: Instagram, href: "https://instagram.com" },
   { label: "Email", Icon: Mail, href: "mailto:nikama235@gmail.com" },
 ];
 

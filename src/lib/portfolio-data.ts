@@ -2,6 +2,10 @@ import p1 from "@/assets/p1.jpg";
 import p2 from "@/assets/p2.png";
 import p3 from "@/assets/p3.jpg";
 import p4 from "@/assets/p4.png";
+import smartBharat1 from "@/assets/p1.png";
+import smartBharat2 from "@/assets/p11.png";
+import smartBharat3 from "@/assets/p111.png";
+import smartBharat4 from "@/assets/p1111.png";
 
 export const NAV_LINKS = [
   { label: "Home", href: "#home" },
@@ -113,6 +117,7 @@ export type Project = {
   detail: string;
   tech: string[];
   image: string;
+  images?: string[];
   category: "Web" | "AI" | "IoT";
   github?: string;
   github2?: string;
@@ -126,7 +131,8 @@ export const PROJECTS: Project[] = [
     detail:
       "Developed an AI-powered smart village platform offering real-time weather updates, news, AI assistance, and location-based information using Next.js, TypeScript, Tailwind CSS, and Google Gemini API.",
     tech: ["React", "TypeScript", "Tailwind", "Gemini API"],
-    image: p1,
+    image: smartBharat1,
+    images: [smartBharat1, smartBharat2, smartBharat3, smartBharat4],
     github: "https://github.com/adityanikam1363/smart-bharat-ai",
     category: "AI",
   },
@@ -149,7 +155,7 @@ export const PROJECTS: Project[] = [
       "Developed an e-tongue system to identify Ayurvedic extracts such as neem, haldi, and rock salt using Random Forest, achieving 94.2% accuracy. Overcame sensor noise through analog filtering and planned improvements using multi-frequency AC impedance analysis.",
     tech: ["React", "FastAPI", "Gemini API", "Sensors"],
     image: p3,
-    category: "AI",
+    category: "IoT",
   },
   {
     title: "Kolhapur CityCare — In Progress",
@@ -158,7 +164,7 @@ export const PROJECTS: Project[] = [
       "Developing a smart civic-issue reporting platform for Kolhapur that allows citizens to report and track issues such as potholes, garbage, street lights, water supply, and drainage. The platform aims to improve communication between citizens and local authorities through a centralized digital system.",
     tech: ["React.js", "Node.js", "MongoDB", "Google Maps API"],
     image: p4,
-    category: "Civic Tech",
+    category: "Web",
   },
 ];
 
@@ -293,6 +299,5 @@ export const TESTIMONIALS = [
 export const SOCIALS = [
   { label: "GitHub", icon: "Github", href: "https://github.com" },
   { label: "LinkedIn", icon: "Linkedin", href: "https://www.linkedin.com/in/adityanikam24?utm_source=share_via&utm_content=profile&utm_medium=member_android" },
-  { label: "Instagram", icon: "Instagram", href: "https://instagram.com" },
   { label: "Email", icon: "Mail", href: "mailto:nikama235@gmail.com" },
 ];

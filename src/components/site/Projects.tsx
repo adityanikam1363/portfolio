@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from "motion/react";
-import { ExternalLink, Github, Search, X } from "lucide-react";
+import { ExternalLink, Github, Search, X, ChevronLeft, ChevronRight } from "lucide-react";
 import { useMemo, useState } from "react";
 import { PROJECTS, type Project } from "@/lib/portfolio-data";
 import { Reveal, SectionHeading } from "./Reveal";
@@ -100,6 +100,7 @@ export function Projects() {
   const [filter, setFilter] = useState<(typeof FILTERS)[number]>("All");
   const [query, setQuery] = useState("");
   const [selected, setSelected] = useState<Project | null>(null);
+  const [imageIndex, setImageIndex] = useState(0);
 
   const visible = useMemo(
     () =>
@@ -175,7 +176,10 @@ export function Projects() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            onClick={() => setSelected(null)}
+            onClick={() => {
+              setSelected(null);
+              setImageIndex(0);
+            }}
             className="fixed inset-0 z-[80] grid place-items-center bg-background/80 p-5 backdrop-blur-md"
           >
             <motion.div
@@ -189,18 +193,71 @@ export function Projects() {
               <button
                 type="button"
                 aria-label="Close"
-                onClick={() => setSelected(null)}
-                className="glass absolute top-4 right-4 grid h-9 w-9 place-items-center rounded-full"
+                onClick={() => {
+                  setSelected(null);
+                  setImageIndex(0);
+                }}
+                className="glass absolute top-4 right-4 z-10 grid h-9 w-9 place-items-center rounded-full"
               >
                 <X className="h-4 w-4" />
               </button>
-              <img
-                src={selected.image}
-                alt={`${selected.title} preview`}
-                width={1280}
-                height={800}
-                className="aspect-[16/9] w-full object-cover"
-              />
+              
+              {/* Image section with slideshow */}
+              <div className="relative">
+                <img
+                  src={selected.images ? selected.images[imageIndex] : selected.image}
+                  alt={`${selected.title} preview`}
+                  width={1280}
+                  height={800}
+                  className="aspect-[16/9] w-full object-cover"
+                />
+                
+                {/* Slideshow navigation */}
+                {selected.images && selected.images.length > 1 && (
+                  <>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setImageIndex((i) =>
+                          i === 0 ? selected.images!.length - 1 : i - 1
+                        )
+                      }
+                      aria-label="Previous image"
+                      className="glass absolute left-4 top-1/2 -translate-y-1/2 z-10 grid h-10 w-10 place-items-center rounded-full"
+                    >
+                      <ChevronLeft className="h-5 w-5" />
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setImageIndex((i) =>
+                          i === selected.images!.length - 1 ? 0 : i + 1
+                        )
+                      }
+                      aria-label="Next image"
+                      className="glass absolute right-4 top-1/2 -translate-y-1/2 z-10 grid h-10 w-10 place-items-center rounded-full"
+                    >
+                      <ChevronRight className="h-5 w-5" />
+                    </button>
+                    
+                    {/* Image indicators */}
+                    <div className="absolute bottom-4 left-1/2 -translate-x-1/2 z-10 flex gap-2">
+                      {selected.images.map((_, i) => (
+                        <button
+                          key={i}
+                          type="button"
+                          onClick={() => setImageIndex(i)}
+                          aria-label={`Go to image ${i + 1}`}
+                          className={`h-2 rounded-full transition-all ${
+                            i === imageIndex ? "w-8 bg-white" : "w-2 bg-white/50"
+                          }`}
+                        />
+                      ))}
+                    </div>
+                  </>
+                )}
+              </div>
+              
               <div className="p-7">
                 <h3 className="text-2xl font-bold text-gradient">{selected.title}</h3>
                 <p className="mt-1 text-sm text-accent">{selected.description}</p>
