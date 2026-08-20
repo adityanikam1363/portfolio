@@ -16,7 +16,7 @@ import { Journey } from "@/components/site/Journey";
 import { Services } from "@/components/site/Services";
 import { Contact, Footer } from "@/components/site/Contact";
 
-const title = "Aditya Nikam — Frontend & React Developer Portfolio";
+const title = "Aditya Nikam Portfolio";
 const description =
   "Portfolio of Aditya Nikam, a frontend and React developer crafting premium, animated and fully responsive web experiences with React, TypeScript and Tailwind CSS.";
 

@@ -79,14 +79,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Aditya Nikam — Frontend & React Developer" },
+      { title: "Aditya Nikam Portfolio" },
       {
         name: "description",
         content:
           "Premium portfolio of Aditya Nikam — frontend developer, React developer and UI designer.",
       },
       { name: "author", content: "Aditya Nikam" },
-      { property: "og:title", content: "Aditya Nikam — Frontend & React Developer" },
+      { property: "og:title", content: "Aditya Nikam Portfolio" },
       {
         property: "og:description",
         content:
