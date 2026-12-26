@@ -8,12 +8,16 @@ import { Reveal, SectionHeading } from "./Reveal";
 
 const socials = [
   { label: "GitHub", Icon: Github, href: "https://github.com/adityanikam1363" },
-  { label: "LinkedIn", Icon: Linkedin, href: "https://www.linkedin.com/in/adityanikam24?utm_source=share_via&utm_content=profile&utm_medium=member_android" },
+  {
+    label: "LinkedIn",
+    Icon: Linkedin,
+    href: "https://www.linkedin.com/in/adityanikam24?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+  },
   { label: "Email", Icon: Mail, href: "mailto:nikama235@gmail.com" },
 ];
 
-type Fields = { name: string; email: string; subject: string; message: string };
-const empty: Fields = { name: "", email: "", subject: "", message: "" };
+type Fields = { name: string; email: string; subject: string; message: string; website: string };
+const empty: Fields = { name: "", email: "", subject: "", message: "", website: "" };
 
 function validate(values: Fields) {
   const errors: Partial<Record<keyof Fields, string>> = {};
@@ -40,6 +44,7 @@ export function Contact() {
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (sending) return;
     const next = validate(values);
     setErrors(next);
     if (Object.keys(next).length > 0) {
@@ -71,33 +76,54 @@ export function Contact() {
         <div className="grid gap-6 lg:grid-cols-[1.1fr_0.9fr]">
           <Reveal>
             <form onSubmit={submit} className="glass rounded-3xl p-6 sm:p-8" noValidate>
+              <div className="absolute -left-[10000px]" aria-hidden="true">
+                <label htmlFor="website">Leave this field empty</label>
+                <input
+                  id="website"
+                  name="website"
+                  value={values.website}
+                  onChange={(e) => update("website", e.target.value)}
+                  tabIndex={-1}
+                  autoComplete="off"
+                />
+              </div>
               <div className="grid gap-4 sm:grid-cols-2">
                 <div>
                   <label htmlFor="name" className="mb-2 block text-xs font-semibold">
-                    Name
+                    Full Name
                   </label>
                   <input
                     id="name"
+                    name="name"
                     value={values.name}
                     onChange={(e) => update("name", e.target.value)}
                     placeholder="Your full name"
                     className={inputClass}
+                    autoComplete="name"
+                    required
+                    maxLength={100}
                   />
                   {errors.name && <p className="mt-1.5 text-xs text-destructive">{errors.name}</p>}
                 </div>
                 <div>
                   <label htmlFor="email" className="mb-2 block text-xs font-semibold">
-                    Email
+                    Email Address
                   </label>
                   <input
                     id="email"
+                    name="email"
                     type="email"
                     value={values.email}
                     onChange={(e) => update("email", e.target.value)}
                     placeholder="you@example.com"
                     className={inputClass}
+                    autoComplete="email"
+                    required
+                    maxLength={254}
                   />
-                  {errors.email && <p className="mt-1.5 text-xs text-destructive">{errors.email}</p>}
+                  {errors.email && (
+                    <p className="mt-1.5 text-xs text-destructive">{errors.email}</p>
+                  )}
                 </div>
               </div>
               <div className="mt-4">
@@ -106,10 +132,13 @@ export function Contact() {
                 </label>
                 <input
                   id="subject"
+                  name="subject"
                   value={values.subject}
                   onChange={(e) => update("subject", e.target.value)}
                   placeholder="What is this about?"
                   className={inputClass}
+                  required
+                  maxLength={200}
                 />
                 {errors.subject && (
                   <p className="mt-1.5 text-xs text-destructive">{errors.subject}</p>
@@ -121,11 +150,14 @@ export function Contact() {
                 </label>
                 <textarea
                   id="message"
+                  name="message"
                   rows={5}
                   value={values.message}
                   onChange={(e) => update("message", e.target.value)}
                   placeholder="Tell me about your project..."
                   className={`${inputClass} resize-none`}
+                  required
+                  maxLength={5000}
                 />
                 {errors.message && (
                   <p className="mt-1.5 text-xs text-destructive">{errors.message}</p>
@@ -134,12 +166,17 @@ export function Contact() {
               <motion.button
                 type="submit"
                 disabled={sending}
+                aria-busy={sending}
                 whileHover={{ scale: 1.02, y: -2 }}
                 whileTap={{ scale: 0.98 }}
                 className="bg-brand-gradient mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl px-5 py-3.5 text-sm font-semibold text-primary-foreground disabled:opacity-70"
                 style={{ boxShadow: "var(--shadow-glow)" }}
               >
-                <Send className="h-4 w-4" />
+                {sending ? (
+                  <span className="h-4 w-4 animate-spin rounded-full border-2 border-current border-r-transparent" />
+                ) : (
+                  <Send className="h-4 w-4" />
+                )}
                 {sending ? "Sending..." : "Send Message"}
               </motion.button>
             </form>

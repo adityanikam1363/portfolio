@@ -72,7 +72,7 @@ export function Services() {
                   className="glass glow-hover group relative h-full overflow-hidden rounded-2xl p-7"
                 >
                   <span
-                    className="absolute -top-16 -right-16 h-40 w-40 rounded-full opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-40"
+                    className="absolute -top-16 -right-16 h-40 w-40 rounded-full opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-25"
                     style={{ background: "var(--gradient-brand)" }}
                   />
                   <span className="bg-brand-gradient relative grid h-12 w-12 place-items-center rounded-xl text-primary-foreground">

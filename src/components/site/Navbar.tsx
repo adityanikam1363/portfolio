@@ -128,6 +128,15 @@ export function Navbar() {
                     </a>
                   </li>
                 ))}
+                <li className="px-3 pt-1 sm:hidden">
+                  <a
+                    href="#contact"
+                    onClick={() => setOpen(false)}
+                    className="bg-brand-gradient block rounded-xl px-3 py-2.5 text-center text-sm font-semibold text-primary-foreground"
+                  >
+                    Hire Me
+                  </a>
+                </li>
               </div>
             </motion.ul>
           )}

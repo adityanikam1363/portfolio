@@ -20,7 +20,7 @@ export function About() {
           <Reveal>
             <div className="relative">
               <div
-                className="absolute -inset-3 rounded-[2rem] opacity-50 blur-2xl"
+                className="absolute -inset-3 rounded-[2rem] opacity-30 blur-2xl"
                 style={{ background: "var(--gradient-brand)" }}
               />
               <div className="glass relative overflow-hidden rounded-[2rem] p-2">

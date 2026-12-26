@@ -4,13 +4,13 @@ Create a modern, premium, fully responsive personal portfolio website with smoot
 
 Color Theme
 
- Primary: #6C63FF
+Primary / accent: #54C99A
 
- Secondary: #8B5CF6
+Secondary: #D6B66C
 
- Accent: #00E5FF
+Additional accent: #E58B68
 
- Background: Dark (#0F172A)
+Background: Dark (#111B18)
 
  Cards: Glassmorphism with blur
 
@@ -447,7 +447,40 @@ npm run dev
 
 ### Contact form email
 
-The contact form sends messages to `nikama235@gmail.com` through Resend. Set
-`RESEND_API_KEY` and `RESEND_FROM_EMAIL` in your local `.env` file and in your
-deployment environment. The sender address must belong to a domain verified in
-Resend. See `.env.example` for the variable names.
+The contact form sends messages through the existing server-side Resend
+integration. Copy `.env.example` to `.env` and configure:
+
+```env
+RESEND_API_KEY=re_your_resend_api_key
+RESEND_FROM_EMAIL="Portfolio <contact@your-verified-domain.com>"
+CONTACT_EMAIL=nikama235@gmail.com
+```
+
+`CONTACT_EMAIL` is the fixed recipient; visitors cannot choose it. Verify the
+domain used by `RESEND_FROM_EMAIL` in Resend before sending. A personal Gmail
+address is not a verified sending domain, so use an address on a domain you
+control and have verified with Resend. Keep the API key server-side and never
+use a `VITE_` prefix for it.
+
+The server validates and trims submissions, rejects the hidden spam-trap field,
+and applies a per-IP limit of five messages per 15 minutes per server instance.
+The in-memory limit is best-effort on serverless deployments; use a shared
+rate-limit store if you need a global limit across concurrent instances.
+
+### Test locally
+
+1. Add the three variables above to `.env`.
+2. Run `npm run dev` and open the local URL printed by Vite.
+3. Submit empty/invalid fields to check client validation.
+4. Submit a valid message to verify delivery; use only after setting a valid
+   Resend API key and verified sender domain. A missing/invalid configuration
+   shows an error rather than a false success.
+
+### Deploy to Vercel
+
+In **Project Settings → Environment Variables**, add `RESEND_API_KEY`,
+`RESEND_FROM_EMAIL`, and `CONTACT_EMAIL` for each required environment. Set
+`RESEND_FROM_EMAIL` to an address on your verified Resend domain and
+`CONTACT_EMAIL` to `nikama235@gmail.com`, then redeploy so the server receives
+the values. Deploy the project using the Vercel Git integration or the Vercel
+CLI (`vercel` followed by `vercel --prod`).
