@@ -444,3 +444,10 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+### Contact form email
+
+The contact form sends messages to `nikama235@gmail.com` through Resend. Set
+`RESEND_API_KEY` and `RESEND_FROM_EMAIL` in your local `.env` file and in your
+deployment environment. The sender address must belong to a domain verified in
+Resend. See `.env.example` for the variable names.

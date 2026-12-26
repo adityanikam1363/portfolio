@@ -3,6 +3,7 @@ import { Github, Linkedin, Mail, MapPin, Phone, Send } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
 import { NAV_LINKS } from "@/lib/portfolio-data";
+import { sendContactMessage } from "@/lib/send-contact-message";
 import { Reveal, SectionHeading } from "./Reveal";
 
 const socials = [
@@ -48,25 +49,7 @@ export function Contact() {
     setSending(true);
 
     try {
-      const response = await fetch("https://formsubmit.co/ajax/nikama235@gmail.com", {
-        method: "POST",
-        headers: {
-          Accept: "application/json",
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          name: values.name,
-          email: values.email,
-          subject: values.subject,
-          message: values.message,
-          _subject: `Portfolio contact: ${values.subject}`,
-          _captcha: "false",
-        }),
-      });
-
-      if (!response.ok) throw new Error("Message delivery failed.");
-
-      setSending(false);
+      await sendContactMessage({ data: values });
       setValues(empty);
       toast.success("Message sent — I'll get back to you soon!");
     } catch {
