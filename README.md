@@ -482,5 +482,6 @@ In **Project Settings → Environment Variables**, add `RESEND_API_KEY`,
 `RESEND_FROM_EMAIL`, and `CONTACT_EMAIL` for each required environment. Set
 `RESEND_FROM_EMAIL` to an address on your verified Resend domain and
 `CONTACT_EMAIL` to `nikama235@gmail.com`, then redeploy so the server receives
-the values. Deploy the project using the Vercel Git integration or the Vercel
-CLI (`vercel` followed by `vercel --prod`).
+the values. Deploy using the Vercel Git integration or the Vercel CLI (`vercel`
+followed by `vercel --prod`). The existing Vite/Nitro setup auto-detects Vercel
+during Vercel builds; do not force the Cloudflare preset there.
