@@ -34,9 +34,8 @@ export function Skills() {
                   <ul className="mt-5 space-y-4">
                     {group.skills.map((skill, si) => (
                       <li key={skill.name}>
-                        <div className="flex items-center justify-between text-xs">
+                        <div className="text-xs">
                           <span className="font-medium">{skill.name}</span>
-                          <span className="text-accent">{skill.level}%</span>
                         </div>
                         <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-muted/70">
                           <motion.div

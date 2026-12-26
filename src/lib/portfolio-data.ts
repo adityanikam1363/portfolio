@@ -66,8 +66,6 @@ export const SKILL_GROUPS = [
       { name: "TypeScript", level: 85 },
       { name: "React", level: 92 },
       { name: "Next.js", level: 80 },
-      { name: "Tailwind CSS", level: 93 },
-      { name: "Bootstrap", level: 82 },
     ],
   },
   {
