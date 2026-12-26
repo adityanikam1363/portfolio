@@ -11,10 +11,10 @@ const contactMessageSchema = z
   .strict();
 
 export const sendContactMessage = createServerFn({ method: "POST" })
-  .inputValidator((data: unknown) => contactMessageSchema.parse(data))
+  .validator((data: unknown) => contactMessageSchema.parse(data))
   .handler(async ({ data }) => {
-    const apiKey = process.env.RESEND_API_KEY;
-    const from = process.env.RESEND_FROM_EMAIL;
+    const apiKey = process.env["RESEND_API_KEY"];
+    const from = process.env["RESEND_FROM_EMAIL"];
 
     if (!apiKey) throw new Error("RESEND_API_KEY is not configured.");
     if (!from) throw new Error("RESEND_FROM_EMAIL is not configured.");
@@ -28,10 +28,11 @@ export const sendContactMessage = createServerFn({ method: "POST" })
       text: `Name: ${data.name}\nEmail: ${data.email}\n\n${data.message}`,
     });
 
-    if (error || !email) {
+    if (error) {
       console.error("Resend contact email request failed:", error);
       throw new Error("Email delivery failed.");
     }
+    if (!email) throw new Error("Resend did not confirm email delivery.");
 
     return { success: true };
   });
