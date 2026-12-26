@@ -297,7 +297,7 @@ export const TESTIMONIALS = [
 ];
 
 export const SOCIALS = [
-  { label: "GitHub", icon: "Github", href: "https://github.com" },
+  { label: "GitHub", icon: "Github", href: "https://github.com/adityanikam1363" },
   { label: "LinkedIn", icon: "Linkedin", href: "https://www.linkedin.com/in/adityanikam24?utm_source=share_via&utm_content=profile&utm_medium=member_android" },
   { label: "Email", icon: "Mail", href: "mailto:nikama235@gmail.com" },
 ];

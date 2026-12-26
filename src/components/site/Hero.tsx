@@ -7,7 +7,7 @@ import { ROLES } from "@/lib/portfolio-data";
 const socialIcons = { Github, Linkedin, Mail } as const;
 
 const socials = [
-  { label: "GitHub", icon: "Github" as const, href: "https://github.com" },
+  { label: "GitHub", icon: "Github" as const, href: "https://github.com/adityanikam1363" },
   { label: "LinkedIn", icon: "Linkedin" as const, href: "https://www.linkedin.com/in/adityanikam24?utm_source=share_via&utm_content=profile&utm_medium=member_android" },
   { label: "Email", icon: "Mail" as const, href: "mailto:nikama235@gmail.com" },
 ];

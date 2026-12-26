@@ -6,7 +6,7 @@ import { NAV_LINKS } from "@/lib/portfolio-data";
 import { Reveal, SectionHeading } from "./Reveal";
 
 const socials = [
-  { label: "GitHub", Icon: Github, href: "https://github.com" },
+  { label: "GitHub", Icon: Github, href: "https://github.com/adityanikam1363" },
   { label: "LinkedIn", Icon: Linkedin, href: "https://www.linkedin.com/in/adityanikam24?utm_source=share_via&utm_content=profile&utm_medium=member_android" },
   { label: "Email", Icon: Mail, href: "mailto:nikama235@gmail.com" },
 ];
