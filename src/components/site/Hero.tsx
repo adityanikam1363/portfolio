@@ -180,7 +180,7 @@ export function Hero() {
             className="relative"
           >
             <div
-              className="animate-spin-slow absolute -inset-4 rounded-[2.5rem] opacity-45 blur-[2px]"
+              className="absolute -inset-4 rounded-[2.5rem] opacity-45 blur-[2px]"
               style={{
                 background: "var(--gradient-brand)",
                 mask: "radial-gradient(farthest-side, transparent calc(100% - 3px), black 0)",
