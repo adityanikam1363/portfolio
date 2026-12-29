@@ -188,7 +188,7 @@ export function Contact() {
                 <h3 className="text-lg font-semibold">Contact information</h3>
                 <ul className="mt-5 space-y-4 text-sm">
                   <li className="flex min-w-0 items-center gap-3">
-                    <span className="bg-brand-gradient grid h-10 w-10 shrink-0 place-items-center rounded-xl text-primary-foreground">
+                    <span className="icon-tile grid h-10 w-10 shrink-0 place-items-center rounded-xl">
                       <Mail className="h-4 w-4" />
                     </span>
                     <span className="min-w-0 truncate text-muted-foreground">
@@ -196,13 +196,13 @@ export function Contact() {
                     </span>
                   </li>
                   <li className="flex min-w-0 items-center gap-3">
-                    <span className="bg-brand-gradient grid h-10 w-10 shrink-0 place-items-center rounded-xl text-primary-foreground">
+                    <span className="icon-tile grid h-10 w-10 shrink-0 place-items-center rounded-xl">
                       <Phone className="h-4 w-4" />
                     </span>
                     <span className="min-w-0 truncate text-muted-foreground">+91 97666 51363</span>
                   </li>
                   <li className="flex min-w-0 items-center gap-3">
-                    <span className="bg-brand-gradient grid h-10 w-10 shrink-0 place-items-center rounded-xl text-primary-foreground">
+                    <span className="icon-tile grid h-10 w-10 shrink-0 place-items-center rounded-xl">
                       <MapPin className="h-4 w-4" />
                     </span>
                     <span className="min-w-0 truncate text-muted-foreground">
@@ -253,7 +253,7 @@ export function Footer() {
         <div className="grid gap-8 sm:grid-cols-[1.4fr_1fr_1fr]">
           <div>
             <a href="#home" className="flex items-center gap-2.5">
-              <span className="bg-brand-gradient grid h-9 w-9 shrink-0 place-items-center rounded-xl text-sm font-bold text-primary-foreground">
+              <span className="icon-tile grid h-9 w-9 shrink-0 place-items-center rounded-xl text-sm font-bold">
                 AN
               </span>
               <span className="font-semibold">Aditya Nikam</span>

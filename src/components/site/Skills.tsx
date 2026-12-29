@@ -25,7 +25,7 @@ export function Skills() {
                   className="glass glow-hover h-full rounded-2xl p-6"
                 >
                   <div className="flex items-center gap-3">
-                    <span className="bg-brand-gradient grid h-10 w-10 shrink-0 place-items-center rounded-xl text-primary-foreground">
+                    <span className="icon-tile grid h-10 w-10 shrink-0 place-items-center rounded-xl">
                       <Icon className="h-5 w-5" />
                     </span>
                     <h3 className="truncate text-lg font-semibold">{group.group}</h3>

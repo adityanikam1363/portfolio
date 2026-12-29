@@ -39,38 +39,40 @@
 :root {
   --radius: 1rem;
   color-scheme: dark;
-  --background: #111b18;
-  --foreground: #f3f5f2;
-  --surface: #1c3029;
-  --card: rgb(28 48 41 / 78%);
-  --card-foreground: #f3f5f2;
-  --popover: #1c3029;
-  --popover-foreground: #f3f5f2;
-  --primary: #54c99a;
-  --primary-foreground: #111b18;
-  --secondary: #d6b66c;
-  --secondary-foreground: #111b18;
-  --muted: #263b33;
-  --muted-foreground: #aab8ae;
-  --accent: #54c99a;
-  --accent-foreground: #111b18;
-  --destructive: #e58b68;
-  --destructive-foreground: #111b18;
-  --border: rgb(170 184 174 / 13%);
-  --glass-border: rgb(170 184 174 / 17%);
-  --input: rgb(170 184 174 / 18%);
-  --ring: #54c99a;
+  --background: #17151f;
+  --foreground: #f5f3ff;
+  --surface: #1e1b2a;
+  --card: #242130;
+  --card-foreground: #f5f3ff;
+  --popover: #242130;
+  --popover-foreground: #f5f3ff;
+  --primary: #a78bfa;
+  --primary-foreground: #17151f;
+  --secondary: #c4b5fd;
+  --secondary-foreground: #17151f;
+  --muted: #302a40;
+  --muted-foreground: #aaa4b8;
+  --accent: #a78bfa;
+  --accent-foreground: #17151f;
+  --destructive: #f87171;
+  --destructive-foreground: #17151f;
+  --border: #373146;
+  --glass-border: #373146;
+  --input: #373146;
+  --ring: #a78bfa;
 
-  --gradient-brand: linear-gradient(120deg, #54c99a, #d6b66c);
+  --gradient-brand: linear-gradient(120deg, #8b5cf6, #a78bfa);
   --gradient-sheen: linear-gradient(
     135deg,
-    rgb(243 245 242 / 9%) 0%,
-    rgb(243 245 242 / 2%) 40%,
+    rgb(245 243 255 / 8%) 0%,
+    rgb(245 243 255 / 2%) 40%,
     transparent 100%
   );
-  --shadow-glow: 0 0 0 1px rgb(84 201 154 / 12%), 0 14px 34px -24px rgb(84 201 154 / 35%);
-  --shadow-glow-accent: 0 0 0 1px rgb(214 182 108 / 16%), 0 14px 34px -24px rgb(214 182 108 / 28%);
-  --shadow-soft: 0 24px 70px -34px rgb(0 0 0 / 55%);
+  --shadow-glow: 0 0 0 1px rgb(167 139 250 / 12%), 0 14px 34px -24px rgb(139 92 246 / 38%);
+  --shadow-glow-accent: 0 0 0 1px rgb(196 181 253 / 14%), 0 14px 34px -24px rgb(167 139 250 / 30%);
+  --shadow-soft: 0 24px 70px -34px rgb(0 0 0 / 50%);
+  --icon-background: #302a40;
+  --icon-foreground: #a78bfa;
 }
 
 .light {
@@ -111,6 +113,8 @@
   --shadow-glow-accent:
     0 0 0 1px oklch(0.85 0.14 200 / 30%), 0 18px 60px -20px oklch(0.85 0.14 200 / 45%);
   --shadow-soft: 0 24px 70px -34px oklch(0.2 0.04 265.5 / 35%);
+  --icon-background: var(--gradient-brand);
+  --icon-foreground: var(--primary-foreground);
 }
 
 @layer base {
@@ -180,6 +184,11 @@
 
 @utility bg-brand-gradient {
   background-image: var(--gradient-brand);
+}
+
+@utility icon-tile {
+  background: var(--icon-background);
+  color: var(--icon-foreground);
 }
 
 @utility glow-hover {

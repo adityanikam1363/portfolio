@@ -46,7 +46,7 @@ export function About() {
                     className="glass glow-hover h-full rounded-2xl p-6"
                     style={{ transformStyle: "preserve-3d" }}
                   >
-                    <span className="bg-brand-gradient grid h-11 w-11 place-items-center rounded-xl text-primary-foreground">
+                    <span className="icon-tile grid h-11 w-11 place-items-center rounded-xl">
                       <Icon className="h-5 w-5" />
                     </span>
                     <h3 className="mt-4 text-lg font-semibold">{card.title}</h3>

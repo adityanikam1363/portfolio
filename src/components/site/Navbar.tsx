@@ -10,6 +10,12 @@ export function Navbar() {
   const [active, setActive] = useState("#home");
 
   useEffect(() => {
+    const shouldUseLight = window.localStorage.getItem("portfolio-theme") === "light";
+    document.documentElement.classList.toggle("light", shouldUseLight);
+    setLight(shouldUseLight);
+  }, []);
+
+  useEffect(() => {
     const onScroll = () => {
       setScrolled(window.scrollY > 30);
       const current = NAV_LINKS.map((l) => l.href).find((href) => {
@@ -29,6 +35,7 @@ export function Navbar() {
     setLight((prev) => {
       const next = !prev;
       document.documentElement.classList.toggle("light", next);
+      window.localStorage.setItem("portfolio-theme", next ? "light" : "dark");
       return next;
     });
   };
@@ -46,7 +53,7 @@ export function Navbar() {
         }`}
       >
         <a href="#home" className="flex min-w-0 items-center gap-2.5">
-          <span className="bg-brand-gradient grid h-9 w-9 shrink-0 place-items-center rounded-xl text-sm font-bold text-primary-foreground">
+          <span className="icon-tile grid h-9 w-9 shrink-0 place-items-center rounded-xl text-sm font-bold">
             AN
           </span>
           <span className="truncate text-sm font-semibold tracking-tight sm:text-base">

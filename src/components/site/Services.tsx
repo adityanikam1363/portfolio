@@ -75,7 +75,7 @@ export function Services() {
                     className="absolute -top-16 -right-16 h-40 w-40 rounded-full opacity-0 blur-3xl transition-opacity duration-500 group-hover:opacity-25"
                     style={{ background: "var(--gradient-brand)" }}
                   />
-                  <span className="bg-brand-gradient relative grid h-12 w-12 place-items-center rounded-xl text-primary-foreground">
+                  <span className="icon-tile relative grid h-12 w-12 place-items-center rounded-xl">
                     <Icon className="h-5 w-5" />
                   </span>
                   <h3 className="relative mt-5 text-lg font-semibold">{service.title}</h3>

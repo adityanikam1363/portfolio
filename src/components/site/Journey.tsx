@@ -72,7 +72,7 @@ export function Journey() {
                   className="glass glow-hover h-full w-full rounded-2xl p-6 text-left"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="bg-brand-gradient grid h-10 w-10 place-items-center rounded-xl text-primary-foreground">
+                    <span className="icon-tile grid h-10 w-10 place-items-center rounded-xl">
                       <Award className="h-5 w-5" />
                     </span>
                     <span className="text-xs text-muted-foreground">{certificate.year}</span>

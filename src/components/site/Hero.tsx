@@ -118,7 +118,7 @@ export function Hero() {
               rel="noreferrer"
               whileHover={{ scale: 1.05, y: -3 }}
               whileTap={{ scale: 0.97 }}
-              className="bg-brand-gradient inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold text-primary-foreground"
+              className="bg-brand-gradient inline-flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
               style={{ boxShadow: "var(--shadow-glow)" }}
             >
               <Download className="h-4 w-4" /> Download Resume
